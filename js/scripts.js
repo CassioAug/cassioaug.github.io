@@ -7,87 +7,70 @@ const translations = {
     home: "Início",
     about: "Sobre",
     skills: "Habilidades",
-    portfolio: "Portfólio",
-    contact: "Contato",
 
     // Hero Section
-    heroTitle:
-      "Advogado Especialista em Tecnologia e Desenvolvedor de Sistemas",
+    heroTitle: "Advogado",
+    heroSubtitle:
+      "Direito Civil, Trabalhista e Previdenciário · Tecnologia e Sistemas",
+    heroOab: "OAB/MG nº 167.341 (Ativa)",
     heroDescription:
-      "Unindo a precisão do Direito com a inovação da Tecnologia para construir soluções estratégicas e eficientes.",
-    contactMe: "Entre em Contato",
-    viewPortfolio: "Conheça meus Projetos",
+      "10 anos de atuação contenciosa e consultiva, unindo rigor jurídico ao uso prático de tecnologia, automação e desenvolvimento de sistemas no dia a dia.",
+    viewAbout: "Conhecer minha trajetória",
+    viewSkills: "Habilidades",
 
     // About Section
     aboutTitle: "Sobre Mim",
     aboutDescription:
-      "Com uma carreira em Direito e Desenvolvimento de Sistemas, minha paixão é criar soluções tecnológicas que resolvem desafios jurídicos e de negócios.",
-    educationTitle: "Formação Acadêmica",
-    degree1: "Análise e Desenvolvimento de Sistemas",
-    degree1Desc: "Centro Universitário Internacional - UNINTER (Cursando)",
-    degree2: "Direito",
-    degree2Desc: "Centro Universitário Newton Paiva (Concluído)",
+      "Advogado com 10 anos de experiência em contencioso e consultivo nas áreas Cível, Trabalhista e Previdenciária. Formado também em Análise e Desenvolvimento de Sistemas, integro tecnologia, análise de dados e automação de rotinas ao trabalho jurídico e corporativo com organização, sigilo e foco em resultados concretos.",
+    educationTitle: "Formação Acadêmica e Idiomas",
+    degree1: "Bacharelado em Direito",
+    degree1Desc: "Centro Universitário Newton Paiva (2011–2015)",
+    degree2: "Análise e Desenvolvimento de Sistemas",
+    degree2Desc: "Centro Universitário Internacional – UNINTER (2024–2026)",
     degree3: "Técnico em Informática",
-    degree3Desc: "Colégio Cotemig (Concluído)",
+    degree3Desc: "Colégio COTEMIG (2012)",
+    languagesLabel: "Idiomas",
+    languagesDesc:
+      "Inglês avançado (Duolingo English Test 140/160) · Espanhol intermediário",
     experienceTitle: "Experiência Profissional",
-    job1: "Advogado Autônomo",
+    job1: "Advocacia Contenciosa e Consultiva",
     job1Desc:
-      "Consultoria e atuação em Direito Digital, Civil e Trabalhista com foco em soluções personalizadas para startups e empresas de tecnologia.",
-    job2: "Desenvolvedor de Sistemas",
+      "10 anos de atuação em Direito Civil (consumidor, família, alimentos e contratos), Trabalhista e Previdenciário (esfera judicial e administrativa junto ao MeuINSS), com condução de petições, recursos, audiências e acordos.",
+    job2: "Atuação Jurídica Corporativa",
     job2Desc:
-      "Desenvolvimento de aplicações web e automação de processos, integrando tecnologia à rotina de negócios.",
-    job3: "Técnico de Informática",
+      "Consultoria preventiva, análise e revisão de contratos, compliance trabalhista e apoio jurídico a rotinas de Recursos Humanos, contabilidade e conformidade documental.",
+    job3: "Tecnologia e Sistemas Aplicados",
     job3Desc:
-      "Experiência consolidada em suporte técnico, manutenção de sistemas e infraestrutura de TI.",
+      "Desenvolvimento prático de scripts, ferramentas e automações integradas diariamente ao fluxo de trabalho jurídico e administrativo, voltadas à organização de dados, documentos e controle de rotinas.",
 
     // Skills Section
-    skillsTitle: "Minhas Habilidades",
+    skillsTitle: "Habilidades e Atuação",
     skillsDescription:
-      "Minha expertise abrange tanto o universo jurídico quanto o tecnológico, permitindo-me criar soluções verdadeiramente completas.",
-    legalSkills: "Habilidades Jurídicas",
-    legalSkill1: "• Direito Digital e LGPD",
-    legalSkill2: "• Análise e Elaboração de Contratos (Tech Contracts)",
-    legalSkill3: "• Direito Civil e Resolução de Disputas",
-    legalSkill4: "• Direito Trabalhista e Relações de Trabalho",
-    legalSkill5: "• Propriedade Intelectual de Software",
-    techSkills: "Habilidades Técnicas",
-    techSkill1: "• Front-End: HTML, CSS, JavaScript",
-    techSkill2: "• Frameworks: Bootstrap e Design Responsivo",
-    techSkill3: "• Back-End: Python e Automação de Scripts",
-    techSkill4: "• Análise de Requisitos e Modelagem de Sistemas",
+      "Atuação consolidada no Direito aliada a domínio prático em tecnologia e sistemas.",
+    legalSkills: "Atuação Jurídica",
+    legalSkill1: "• Direito Civil e do Consumidor",
+    legalSkill2: "• Direito de Família e Alimentos",
+    legalSkill3: "• Direito Trabalhista e Compliance",
+    legalSkill4: "• Direito Previdenciário (judicial e MeuINSS/RGPS)",
+    legalSkill5: "• Contratos, Petições, Recursos, Audiências e Acordos",
+    legalSkill6:
+      "• Sistemas Judiciais e Gov.br (PJe, e-SAJ, eproc, Projudi, JPe-Themis)",
+    techSkills: "Competências Técnicas",
+    techSkill1:
+      "• Python e Automação (ferramentas CLI, processamento de PDFs, XML e planilhas)",
+    techSkill2: "• Scripting e Sistemas (Bash/Linux, PowerShell/Windows, Git)",
+    techSkill3: "• Desenvolvimento Web (HTML, CSS, JavaScript, Bootstrap)",
+    techSkill4:
+      "• Bancos de Dados (SQL/SQLite e NoSQL) e Estruturação de Dados (JSON, CSV)",
     techSkill5: "• APIs e Integração de Sistemas",
-    integrationTitle: "A Interseção entre Direito e Tecnologia",
+    techSkill6: "• Segurança da Informação, Privacidade e LGPD",
+    integrationTitle: "Direito e Tecnologia na Prática",
     integrationDescription:
-      "Minha abordagem única me permite não apenas entender as complexidades legais, mas também construir as ferramentas para navegá-las. Desenvolvo sistemas que otimizam processos, garantem conformidade (compliance) e transformam desafios jurídicos em vantagens competitivas.",
-
-    // Portfolio Section
-    portfolioTitle: "Portfólio de Projetos",
-    portfolioDescription:
-      "Explore alguns dos projetos que desenvolvi, onde a sinergia entre o conhecimento jurídico e a tecnologia se torna tangível.",
-    project1Title: "Web App Relatório de NFe",
-    project1Description:
-      "Aplicação web para a extração de dados de arquivos XML de Nota Fiscal Eletrônica (NF-e), por meio de uma tabela interativa, permitindo a geração de relatórios consolidados e exportação em CSV.",
-    project2Title: "Debian Bundle Manager",
-    project2Description:
-      "Um poderoso script em Bash para automatizar a instalação de conjuntos de software em sistemas baseados em Debian usando APT e Flatpak a partir de um arquivo de texto.",
-    project3Title: "JudInfo",
-    project3Description:
-      "Uma ferramenta de linha de comando intuitiva, desenvolvida em Python para interagir com a API DataJud do Conselho Nacional de Justiça (CNJ). Projetada para advogados, desenvolvedores e analistas, com o objetivo de automatizar e simplificar o acesso a dados judiciais públicos.",
-    viewProject: "Ver Projeto",
-
-    // Contact Section
-    contactTitle: "Vamos Conversar",
-    contactDescription:
-      "Estou sempre aberto a novos desafios e oportunidades. Se você tem um projeto em mente ou gostaria de saber mais, entre em contato!",
-    formName: "Seu Nome",
-    formEmail: "Seu E-mail",
-    formSubject: "Assunto",
-    formMessage: "Sua Mensagem",
-    formSubmit: "Enviar Mensagem",
+      "A combinação entre a prática jurídica e o desenvolvimento de sistemas me permite atuar com maior precisão, organização e eficiência. Seja na condução técnica de processos e contratos, seja na estruturação de dados e automação de rotinas administrativas e jurídicas, o foco está sempre em soluções claras, confiáveis e adaptadas à necessidade real de cada demanda.",
 
     // Footer
     footerText:
-      "© 2025 Cássio Augusto Couto Soares. Todos os direitos reservados.",
+      "© 2026 Cássio Augusto Couto Soares · OAB/MG nº 167.341. Todos os direitos reservados.",
   },
 
   en: {
@@ -95,85 +78,69 @@ const translations = {
     home: "Home",
     about: "About",
     skills: "Skills",
-    portfolio: "Portfolio",
-    contact: "Contact",
 
     // Hero Section
-    heroTitle: "Lawyer and Systems Developer",
+    heroTitle: "Lawyer",
+    heroSubtitle: "Civil, Labor & Social Security Law · Technology & Systems",
+    heroOab: "OAB/MG No. 167.341 (Active)",
     heroDescription:
-      "Fusing legal precision with technological innovation to build strategic and efficient solutions.",
-    contactMe: "Get in Touch",
-    viewPortfolio: "View My Projects",
+      "10 years of litigation and advisory experience, combining legal rigor with the practical daily use of technology, automation, and systems development.",
+    viewAbout: "View My Background",
+    viewSkills: "Skills",
 
     // About Section
     aboutTitle: "About Me",
     aboutDescription:
-      "With career in Law and Systems Development, my passion is creating tech-driven solutions to solve complex legal and business challenges.",
-    educationTitle: "Academic Background",
-    degree1: "Systems Analysis and Development",
-    degree1Desc: "International University Center - UNINTER (In Progress)",
-    degree2: "Bachelor of Laws (LL.B.)",
-    degree2Desc: "Newton Paiva University Center (Completed)",
+      "Lawyer with 10 years of experience in litigation and advisory work across Civil, Labor, and Social Security Law. Also trained in Systems Analysis and Development, I integrate technology, data handling, and workflow automation into legal and corporate practice with organization, confidentiality, and focus on practical results.",
+    educationTitle: "Academic Background & Languages",
+    degree1: "Bachelor of Laws (LL.B.)",
+    degree1Desc: "Newton Paiva University Center (2011–2015)",
+    degree2: "Systems Analysis and Development",
+    degree2Desc: "International University Center – UNINTER (2024–2026)",
     degree3: "IT Technician",
-    degree3Desc: "Cotemig College (Completed)",
+    degree3Desc: "Cotemig College (2012)",
+    languagesLabel: "Languages",
+    languagesDesc:
+      "Advanced English (Duolingo English Test 140/160) · Intermediate Spanish",
     experienceTitle: "Professional Experience",
-    job1: "Independent Lawyer",
+    job1: "Litigation & Advisory Law",
     job1Desc:
-      "Consulting and practice in Digital, Civil, and Labor Law, with a focus on tailored solutions for startups and tech companies.",
-    job2: "Systems Developer",
+      "10 years practicing Civil Law (consumer, family, child support, and contracts), Labor Law, and Social Security Law (judicial and administrative proceedings via MeuINSS), handling pleadings, appeals, hearings, and settlements.",
+    job2: "Corporate Legal Practice",
     job2Desc:
-      "Developing web applications and process automation, integrating technology into business workflows.",
-    job3: "IT Technician",
+      "Preventive consulting, contract drafting and review, labor compliance, and legal support for HR, accounting, and documentary compliance routines.",
+    job3: "Applied Technology & Systems",
     job3Desc:
-      "Consolidated experience in technical support, system maintenance, and IT infrastructure.",
+      "Hands-on development of scripts, tools, and automations integrated daily into legal and administrative workflows, focused on organizing data, documents, and routine controls.",
 
     // Skills Section
-    skillsTitle: "My Skills",
+    skillsTitle: "Skills & Practice Areas",
     skillsDescription:
-      "My expertise spans both the legal and technological domains, allowing me to create truly comprehensive solutions.",
-    legalSkills: "Legal Skills",
-    legalSkill1: "• Digital Law & Data Privacy (LGPD/GDPR)",
-    legalSkill2: "• Tech Contract Drafting and Analysis",
-    legalSkill3: "• Civil Law & Dispute Resolution",
-    legalSkill4: "• Labor Law & Employment Relations",
-    legalSkill5: "• Software Intellectual Property",
+      "Consolidated legal practice combined with hands-on proficiency in technology and systems.",
+    legalSkills: "Legal Practice",
+    legalSkill1: "• Civil & Consumer Law",
+    legalSkill2: "• Family Law & Child Support",
+    legalSkill3: "• Labor Law & Compliance",
+    legalSkill4: "• Social Security Law (judicial & MeuINSS/RGPS)",
+    legalSkill5: "• Contracts, Pleadings, Appeals, Hearings & Settlements",
+    legalSkill6:
+      "• Brazilian Court & Gov.br Systems (PJe, e-SAJ, eproc, Projudi, JPe-Themis)",
     techSkills: "Technical Skills",
-    techSkill1: "• Front-End: HTML, CSS, JavaScript",
-    techSkill2: "• Frameworks: Bootstrap & Responsive Design",
-    techSkill3: "• Back-End: Python & Scripting Automation",
-    techSkill4: "• Requirements Analysis & Systems Modeling",
+    techSkill1:
+      "• Python & Automation (CLI tools, PDF, XML & spreadsheet processing)",
+    techSkill2: "• Scripting & Systems (Bash/Linux, PowerShell/Windows, Git)",
+    techSkill3: "• Web Development (HTML, CSS, JavaScript, Bootstrap)",
+    techSkill4:
+      "• Databases (SQL/SQLite & NoSQL) & Structured Data (JSON, CSV)",
     techSkill5: "• APIs & Systems Integration",
-    integrationTitle: "The Intersection of Law and Technology",
+    techSkill6: "• Information Security, Privacy & Data Protection (LGPD)",
+    integrationTitle: "Law & Technology in Practice",
     integrationDescription:
-      "My unique approach allows me not just to understand legal complexities, but also to build the tools to navigate them. I develop systems that optimize processes, ensure compliance, and turn legal challenges into competitive advantages.",
-
-    // Portfolio Section
-    portfolioTitle: "Project Portfolio",
-    portfolioDescription:
-      "Explore some of the projects I've developed, where the synergy between legal knowledge and technology becomes tangible.",
-    project1Title: "Invoice Report Web App",
-    project1Description:
-      "Web application for extracting data from XML files of Brazilian Electronic Invoices (NF-e), through an interactive table, allowing the generation of consolidated reports and export in CSV format.",
-    project2Title: "Debian Bundle Manager",
-    project2Description:
-      "A powerful Bash script to automate software installation on Debian-based systems using APT and Flatpak from a text file.",
-    project3Title: "JudInfo",
-    project3Description:
-      " A user-friendly command-line tool built with Python to interact with Brazil's National Council of Justice (CNJ) DataJud API. Designed for lawyers, developers, and analysts to automate and simplify access to public judicial data.",
-    viewProject: "View Project",
-
-    // Contact Section
-    contactTitle: "Let's Talk",
-    contactDescription:
-      "I'm always open to new challenges and opportunities. If you have a project in mind or would like to learn more, feel free to reach out!",
-    formName: "Your Name",
-    formEmail: "Your Email",
-    formSubject: "Subject",
-    formMessage: "Your Message",
-    formSubmit: "Send Message",
+      "Combining legal practice with systems development allows me to work with greater precision, organization, and efficiency. Whether conducting litigation and contract review or structuring data and automating administrative and legal routines, the focus is always on clear, reliable solutions tailored to each case's real needs.",
 
     // Footer
-    footerText: "© 2025 Cássio Augusto Couto Soares. All rights reserved.",
+    footerText:
+      "© 2026 Cássio Augusto Couto Soares · OAB/MG No. 167.341. All rights reserved.",
   },
 };
 
@@ -187,7 +154,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
   // Theme toggle functionality
   const themeToggle = document.getElementById("themeToggle");
-  themeToggle.addEventListener("click", toggleTheme);
+  if (themeToggle) {
+    themeToggle.addEventListener("click", toggleTheme);
+  }
 
   // Language switcher functionality
   const languageOptions = document.querySelectorAll(".language-option");
@@ -197,85 +166,21 @@ document.addEventListener("DOMContentLoaded", function () {
       currentLanguage = this.getAttribute("data-lang");
       document.getElementById("currentLanguage").textContent =
         currentLanguage.toUpperCase();
+      document.documentElement.lang =
+        currentLanguage === "pt" ? "pt-BR" : "en";
       updateLanguage();
     });
   });
 
-  // Form submission to Google Forms
-  const contactForm = document.getElementById("contactForm");
-  const statusDiv = document.getElementById("form-status");
-
-  if (contactForm) {
-    contactForm.addEventListener("submit", function (e) {
-      e.preventDefault();
-
-      // Set loading message based on current language
-      statusDiv.textContent =
-        currentLanguage === "pt"
-          ? "Enviando, por favor aguarde..."
-          : "Sending, please wait...";
-      statusDiv.style.display = "block";
-      statusDiv.className = "alert alert-info";
-
-      // Google Form field mapping
-      const formData = {
-        "entry.765598628": document.getElementById("name").value, // Name
-        "entry.647321037": document.getElementById("email").value, // Email
-        "entry.16358610": document.getElementById("subject").value, // Subject
-        "entry.2022728961": document.getElementById("message").value, // Message
-      };
-
-      const formActionURL =
-        "https://docs.google.com/forms/u/0/d/e/1FAIpQLSeLvj2m0jAaJJm_KNXAanALnG1PoD8G9N1an0pwtfangutTiA/formResponse";
-
-      const urlEncodedData = new URLSearchParams(formData).toString();
-
-      fetch(formActionURL, {
-        method: "POST",
-        mode: "no-cors",
-        headers: {
-          "Content-Type": "application/x-www-form-urlencoded",
-        },
-        body: urlEncodedData,
-      })
-        .then(() => {
-          // Success message based on language
-          statusDiv.textContent =
-            currentLanguage === "pt"
-              ? "Mensagem enviada com sucesso!"
-              : "Message sent successfully!";
-          statusDiv.className = "alert alert-success";
-          contactForm.reset();
-        })
-        .catch((error) => {
-          console.log("Error (may be ignored due to no-cors):", error);
-          // Still show success since no-cors always throws error
-          statusDiv.textContent =
-            currentLanguage === "pt"
-              ? "Mensagem enviada com sucesso!"
-              : "Message sent successfully!";
-          statusDiv.className = "alert alert-success";
-          contactForm.reset();
-        })
-        .finally(() => {
-          setTimeout(() => {
-            statusDiv.style.display = "none";
-          }, 5000);
-        });
-    });
-  }
-
   // Smooth scrolling for navigation links
   document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
     anchor.addEventListener("click", function (e) {
-      e.preventDefault();
-
       const targetId = this.getAttribute("href");
       if (targetId === "#") return;
 
       const targetElement = document.querySelector(targetId);
       if (targetElement) {
-        // Calculate the position considering the fixed navbar
+        e.preventDefault();
         const navbarHeight = document.querySelector(".navbar").offsetHeight;
         const targetPosition = targetElement.offsetTop - navbarHeight;
 
@@ -284,34 +189,47 @@ document.addEventListener("DOMContentLoaded", function () {
           behavior: "smooth",
         });
 
-        // Update URL without page jump
         history.pushState(null, null, targetId);
       }
     });
   });
 
   // Update active nav link on scroll
-  window.addEventListener("scroll", function () {
-    let current = "";
-    const sections = document.querySelectorAll("section");
-    const navbarHeight = document.querySelector(".navbar").offsetHeight;
-
-    sections.forEach((section) => {
-      const sectionTop = section.offsetTop;
-      const sectionHeight = section.clientHeight;
-      if (scrollY >= sectionTop - navbarHeight - 50) {
-        current = section.getAttribute("id");
-      }
-    });
-
-    document.querySelectorAll(".navbar-nav .nav-link").forEach((link) => {
-      link.classList.remove("active");
-      if (link.getAttribute("href") === `#${current}`) {
-        link.classList.add("active");
-      }
-    });
-  });
+  window.addEventListener("scroll", updateActiveNavLink);
+  updateActiveNavLink();
 });
+
+// Update active nav link based on scroll position
+function updateActiveNavLink() {
+  const sections = document.querySelectorAll("section[id]");
+  const navbar = document.querySelector(".navbar");
+  const navbarHeight = navbar ? navbar.offsetHeight : 0;
+  let current = "";
+
+  sections.forEach((section) => {
+    if (window.scrollY >= section.offsetTop - navbarHeight - 50) {
+      current = section.getAttribute("id");
+    }
+  });
+
+  // Highlight last section when scrolled to bottom
+  if (
+    window.innerHeight + window.scrollY >=
+    document.documentElement.scrollHeight - 2
+  ) {
+    const lastSection = sections[sections.length - 1];
+    if (lastSection) {
+      current = lastSection.getAttribute("id");
+    }
+  }
+
+  document.querySelectorAll(".navbar-nav .nav-link").forEach((link) => {
+    link.classList.remove("active");
+    if (link.getAttribute("href") === `#${current}`) {
+      link.classList.add("active");
+    }
+  });
+}
 
 // Update language function
 function updateLanguage() {
@@ -330,17 +248,17 @@ function toggleTheme() {
 
   document.body.setAttribute("data-bs-theme", newTheme);
 
-  // Update theme toggle icon
   const themeIcon = document.querySelector("#themeToggle i");
-  if (newTheme === "dark") {
-    themeIcon.classList.remove("fa-moon");
-    themeIcon.classList.add("fa-sun");
-  } else {
-    themeIcon.classList.remove("fa-sun");
-    themeIcon.classList.add("fa-moon");
+  if (themeIcon) {
+    if (newTheme === "dark") {
+      themeIcon.classList.remove("fa-moon");
+      themeIcon.classList.add("fa-sun");
+    } else {
+      themeIcon.classList.remove("fa-sun");
+      themeIcon.classList.add("fa-moon");
+    }
   }
 
-  // Store theme preference in localStorage
   localStorage.setItem("theme", newTheme);
 }
 
@@ -349,9 +267,8 @@ const savedTheme = localStorage.getItem("theme");
 if (savedTheme) {
   document.body.setAttribute("data-bs-theme", savedTheme);
 
-  // Update theme toggle icon based on saved theme
   const themeIcon = document.querySelector("#themeToggle i");
-  if (savedTheme === "dark") {
+  if (themeIcon && savedTheme === "dark") {
     themeIcon.classList.remove("fa-moon");
     themeIcon.classList.add("fa-sun");
   }

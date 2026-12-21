@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cassio Soares | Advogado e Desenvolvedor de Sistemas</title>
+    <title>Cássio Soares | Advogado · Tecnologia e Sistemas</title>
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <!-- Font Awesome -->
@@ -22,13 +22,14 @@
     <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
         <div class="container">
             <a class="navbar-brand fw-bold" href="#home">Cássio Soares</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Alternar navegação">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
                     <li class="nav-item">
-                        <a class="nav-link" href="#home" data-i18n="home">Início</a>
+                        <a class="nav-link active" href="#home" data-i18n="home">Início</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="#about" data-i18n="about">Sobre</a>
@@ -36,25 +37,20 @@
                     <li class="nav-item">
                         <a class="nav-link" href="#skills" data-i18n="skills">Habilidades</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#portfolio" data-i18n="portfolio">Portfólio</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#contact" data-i18n="contact">Contato</a>
-                    </li>
                 </ul>
-                <div class="ms-3 d-flex">
+                <div class="ms-lg-3 mt-3 mt-lg-0 d-flex align-items-center">
                     <div class="dropdown me-2">
                         <button class="btn btn-outline-light btn-sm dropdown-toggle" type="button" id="languageDropdown"
-                            data-bs-toggle="dropdown">
+                            data-bs-toggle="dropdown" aria-expanded="false">
                             <i class="fas fa-globe me-1"></i> <span id="currentLanguage">PT</span>
                         </button>
-                        <ul class="dropdown-menu">
+                        <ul class="dropdown-menu dropdown-menu-end">
                             <li><a class="dropdown-item language-option" href="#" data-lang="pt">Português</a></li>
                             <li><a class="dropdown-item language-option" href="#" data-lang="en">English</a></li>
                         </ul>
                     </div>
-                    <button class="btn btn-outline-light btn-sm" id="themeToggle">
+                    <button class="btn btn-outline-light btn-sm" id="themeToggle" type="button"
+                        aria-label="Alternar tema claro/escuro">
                         <i class="fas fa-moon"></i>
                     </button>
                 </div>
@@ -67,7 +63,10 @@
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-lg-6">
-                    <h1 class="display-4 fw-bold mb-3" data-i18n="heroTitle">Advogado e Desenvolvedor de Sistemas</h1>
+                    <h1 class="display-4 fw-bold mb-2" data-i18n="heroTitle">Advogado</h1>
+                    <p class="hero-subtitle mb-3" data-i18n="heroSubtitle">Direito Civil, Trabalhista e Previdenciário
+                        · Tecnologia e Sistemas</p>
+                    <p class="oab-badge mb-4" data-i18n="heroOab">OAB/MG nº 167.341 (Ativa)</p>
                     <!-- Profile image position in mobile screen - Begin -->
                     <div class="d-lg-none text-center mb-4">
                         <div class="profile-image-container mx-auto">
@@ -76,13 +75,14 @@
                         </div>
                     </div>
                     <!-- Profile image position in mobile screen - End -->
-                    <p class="lead mb-4" data-i18n="heroDescription">Combinando expertise jurídica com tecnologia para
-                        oferecer soluções inovadoras e eficientes aos meus clientes.</p>
+                    <p class="lead mb-4" data-i18n="heroDescription">10 anos de atuação contenciosa e consultiva,
+                        unindo rigor jurídico ao uso prático de tecnologia, automação e desenvolvimento de sistemas no
+                        dia a dia.</p>
                     <div class="d-flex flex-wrap gap-3">
-                        <a href="#contact" class="btn btn-primary btn-lg px-4" data-i18n="contactMe">Entre em
-                            Contato</a>
-                        <a href="#portfolio" class="btn btn-outline-primary btn-lg px-4" data-i18n="viewPortfolio">Ver
-                            Portfólio</a>
+                        <a href="#about" class="btn btn-primary btn-lg px-4" data-i18n="viewAbout">Conhecer minha
+                            trajetória</a>
+                        <a href="#skills" class="btn btn-outline-primary btn-lg px-4"
+                            data-i18n="viewSkills">Habilidades</a>
                     </div>
                 </div>
                 <!-- Profile image position in desktop screen -->
@@ -101,9 +101,11 @@
             <div class="row">
                 <div class="col-lg-8 mx-auto text-center mb-5">
                     <h2 class="section-title mb-4" data-i18n="aboutTitle">Sobre Mim</h2>
-                    <p class="text-muted" data-i18n="aboutDescription">Advogado e desenvolvedor de sistemas com
-                        experiência em ambas as áreas, buscando integrar tecnologia e direito para criar soluções
-                        eficientes.</p>
+                    <p class="text-muted" data-i18n="aboutDescription">Advogado com 10 anos de experiência em
+                        contencioso e consultivo nas áreas Cível, Trabalhista e Previdenciária. Formado também em
+                        Análise e Desenvolvimento de Sistemas, integro tecnologia, análise de dados e automação de
+                        rotinas ao trabalho jurídico e corporativo com organização, sigilo e foco em resultados
+                        concretos.</p>
                 </div>
             </div>
             <div class="row">
@@ -114,22 +116,27 @@
                                 <div class="icon-container rounded-circle me-3">
                                     <i class="fas fa-graduation-cap fa-lg"></i>
                                 </div>
-                                <h5 class="card-title mb-0" data-i18n="educationTitle">Formação Acadêmica</h5>
+                                <h5 class="card-title mb-0" data-i18n="educationTitle">Formação Acadêmica e Idiomas</h5>
                             </div>
-                            <ul class="list-unstyled">
+                            <ul class="list-unstyled mb-0">
                                 <li class="mb-3">
-                                    <strong data-i18n="degree1">Análise e Desenvolvimento de Sistemas</strong>
-                                    <p class="text-muted small mb-0" data-i18n="degree1Desc">Centro Universitário
-                                        Internacional - UNINTER (Cursando)</p>
+                                    <strong data-i18n="degree1">Bacharelado em Direito</strong>
+                                    <p class="text-muted small mb-0" data-i18n="degree1Desc">Centro Universitário Newton
+                                        Paiva (2011–2015)</p>
                                 </li>
                                 <li class="mb-3">
-                                    <strong data-i18n="degree2">Direito</strong>
-                                    <p class="text-muted small mb-0" data-i18n="degree2Desc">Centro Universitário Newton
-                                        Paiva</p>
+                                    <strong data-i18n="degree2">Análise e Desenvolvimento de Sistemas</strong>
+                                    <p class="text-muted small mb-0" data-i18n="degree2Desc">Centro Universitário
+                                        Internacional – UNINTER (2024–2026)</p>
                                 </li>
-                                <li>
+                                <li class="mb-3">
                                     <strong data-i18n="degree3">Técnico em Informática</strong>
-                                    <p class="text-muted small mb-0" data-i18n="degree3Desc">Colégio Cotemig</p>
+                                    <p class="text-muted small mb-0" data-i18n="degree3Desc">Colégio COTEMIG (2012)</p>
+                                </li>
+                                <li class="pt-2 border-top">
+                                    <strong data-i18n="languagesLabel">Idiomas</strong>
+                                    <p class="text-muted small mb-0" data-i18n="languagesDesc">Inglês avançado (Duolingo
+                                        English Test 140/160) · Espanhol intermediário</p>
                                 </li>
                             </ul>
                         </div>
@@ -144,21 +151,26 @@
                                 </div>
                                 <h5 class="card-title mb-0" data-i18n="experienceTitle">Experiência Profissional</h5>
                             </div>
-                            <ul class="list-unstyled">
+                            <ul class="list-unstyled mb-0">
                                 <li class="mb-3">
-                                    <strong data-i18n="job1">Advogado Autônomo</strong>
-                                    <p class="text-muted small mb-0" data-i18n="job1Desc">Atuação em diversas áreas do
-                                        direito, com foco em soluções personalizadas</p>
+                                    <strong data-i18n="job1">Advocacia Contenciosa e Consultiva</strong>
+                                    <p class="text-muted small mb-0" data-i18n="job1Desc">10 anos de atuação em Direito
+                                        Civil (consumidor, família, alimentos e contratos), Trabalhista e
+                                        Previdenciário (esfera judicial e administrativa junto ao MeuINSS), com condução
+                                        de petições, recursos, audiências e acordos.</p>
                                 </li>
                                 <li class="mb-3">
-                                    <strong data-i18n="job2">Técnico de Informática</strong>
-                                    <p class="text-muted small mb-0" data-i18n="job2Desc">Suporte técnico, manutenção de
-                                        sistemas e infraestrutura de TI</p>
+                                    <strong data-i18n="job2">Atuação Jurídica Corporativa</strong>
+                                    <p class="text-muted small mb-0" data-i18n="job2Desc">Consultoria preventiva,
+                                        análise e revisão de contratos, compliance trabalhista e apoio jurídico a
+                                        rotinas de Recursos Humanos, contabilidade e conformidade documental.</p>
                                 </li>
                                 <li>
-                                    <strong data-i18n="job3">Desenvolvedor de Sistemas</strong>
-                                    <p class="text-muted small mb-0" data-i18n="job3Desc">Desenvolvimento de aplicações
-                                        web e mobile</p>
+                                    <strong data-i18n="job3">Tecnologia e Sistemas Aplicados</strong>
+                                    <p class="text-muted small mb-0" data-i18n="job3Desc">Desenvolvimento prático de
+                                        scripts, ferramentas e automações integradas diariamente ao fluxo de trabalho
+                                        jurídico e administrativo, voltadas à organização de dados, documentos e
+                                        controle de rotinas.</p>
                                 </li>
                             </ul>
                         </div>
@@ -173,9 +185,9 @@
         <div class="container">
             <div class="row">
                 <div class="col-lg-8 mx-auto text-center mb-5">
-                    <h2 class="section-title mb-4" data-i18n="skillsTitle">Minhas Habilidades</h2>
-                    <p class="text-muted" data-i18n="skillsDescription">Combinando conhecimentos jurídicos e
-                        tecnológicos para oferecer soluções completas e inovadoras.</p>
+                    <h2 class="section-title mb-4" data-i18n="skillsTitle">Habilidades e Atuação</h2>
+                    <p class="text-muted" data-i18n="skillsDescription">Atuação consolidada no Direito aliada a domínio
+                        prático em tecnologia e sistemas.</p>
                 </div>
             </div>
             <div class="row">
@@ -186,14 +198,18 @@
                                 <div class="icon-container rounded-circle me-3">
                                     <i class="fas fa-scale-balanced fa-lg"></i>
                                 </div>
-                                <h5 class="card-title mb-0" data-i18n="legalSkills">Habilidades Jurídicas</h5>
+                                <h5 class="card-title mb-0" data-i18n="legalSkills">Atuação Jurídica</h5>
                             </div>
-                            <ul class="list-unstyled">
-                                <li class="mb-2" data-i18n="legalSkill1">• Direito Civil e Contratual</li>
-                                <li class="mb-2" data-i18n="legalSkill2">• Direito Trabalhista</li>
-                                <li class="mb-2" data-i18n="legalSkill3">• Direito Digital</li>
-                                <li class="mb-2" data-i18n="legalSkill4">• Proteção de Dados</li>
-                                <li data-i18n="legalSkill5">• Elaboração e Análise de Contratos</li>
+                            <ul class="list-unstyled mb-0">
+                                <li class="mb-2" data-i18n="legalSkill1">• Direito Civil e do Consumidor</li>
+                                <li class="mb-2" data-i18n="legalSkill2">• Direito de Família e Alimentos</li>
+                                <li class="mb-2" data-i18n="legalSkill3">• Direito Trabalhista e Compliance</li>
+                                <li class="mb-2" data-i18n="legalSkill4">• Direito Previdenciário (judicial e
+                                    MeuINSS/RGPS)</li>
+                                <li class="mb-2" data-i18n="legalSkill5">• Contratos, Petições, Recursos, Audiências e
+                                    Acordos</li>
+                                <li data-i18n="legalSkill6">• Sistemas Judiciais e Gov.br (PJe, e-SAJ, eproc, Projudi,
+                                    JPe-Themis)</li>
                             </ul>
                         </div>
                     </div>
@@ -205,14 +221,19 @@
                                 <div class="icon-container rounded-circle me-3">
                                     <i class="fas fa-code fa-lg"></i>
                                 </div>
-                                <h5 class="card-title mb-0" data-i18n="techSkills">Habilidades Técnicas</h5>
+                                <h5 class="card-title mb-0" data-i18n="techSkills">Competências Técnicas</h5>
                             </div>
-                            <ul class="list-unstyled">
-                                <li class="mb-2" data-i18n="techSkill1">• HTML, CSS, JavaScript</li>
-                                <li class="mb-2" data-i18n="techSkill2">• Bootstrap e Design Responsivo</li>
-                                <li class="mb-2" data-i18n="techSkill3">• Desenvolvimento Front-end</li>
-                                <li class="mb-2" data-i18n="techSkill4">• Python</li>
-                                <li data-i18n="techSkill5">• Desenvolvimento e Análise de Sistemas</li>
+                            <ul class="list-unstyled mb-0">
+                                <li class="mb-2" data-i18n="techSkill1">• Python e Automação (ferramentas CLI,
+                                    processamento de PDFs, XML e planilhas)</li>
+                                <li class="mb-2" data-i18n="techSkill2">• Scripting e Sistemas (Bash/Linux,
+                                    PowerShell/Windows, Git)</li>
+                                <li class="mb-2" data-i18n="techSkill3">• Desenvolvimento Web (HTML, CSS, JavaScript,
+                                    Bootstrap)</li>
+                                <li class="mb-2" data-i18n="techSkill4">• Bancos de Dados (SQL/SQLite e NoSQL) e
+                                    Estruturação de Dados (JSON, CSV)</li>
+                                <li class="mb-2" data-i18n="techSkill5">• APIs e Integração de Sistemas</li>
+                                <li data-i18n="techSkill6">• Segurança da Informação, Privacidade e LGPD</li>
                             </ul>
                         </div>
                     </div>
@@ -226,168 +247,14 @@
                                 <div class="icon-container rounded-circle me-3">
                                     <i class="fas fa-lightbulb fa-lg"></i>
                                 </div>
-                                <h5 class="card-title mb-0" data-i18n="integrationTitle">Integração Direito e Tecnologia
+                                <h5 class="card-title mb-0" data-i18n="integrationTitle">Direito e Tecnologia na Prática
                                 </h5>
                             </div>
-                            <p data-i18n="integrationDescription">Minha abordagem única combina conhecimentos jurídicos
-                                profundos com expertise em tecnologia para oferecer soluções completas. Desenvolvo
-                                sistemas que atendem às necessidades legais específicas de empresas e profissionais,
-                                criando ferramentas que otimizam processos jurídicos e garantem conformidade com a
-                                legislação.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Portfolio Section -->
-    <section id="portfolio" class="py-5">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-8 mx-auto text-center mb-5">
-                    <h2 class="section-title mb-4" data-i18n="portfolioTitle">Portfólio</h2>
-                    <p class="text-muted" data-i18n="portfolioDescription">Alguns dos projetos que desenvolvi,
-                        demonstrando a integração entre direito e tecnologia.</p>
-                </div>
-            </div>
-            <div class="row">
-                <!-- Project 1: Web App Relatório de NFe -->
-                <div class="col-md-4 mb-4">
-                    <div class="card h-100 border-0 shadow-sm portfolio-card">
-                        <div class="card-body p-4 d-flex flex-column">
-                            <div class="d-flex align-items-center mb-3">
-                                <div class="icon-container rounded-circle me-3">
-                                    <i class="fas fa-globe fa-lg"></i>
-                                </div>
-                                <h5 class="card-title mb-0" data-i18n="project1Title">Web App Relatório de NFe</h5>
-                            </div>
-                            <p class="card-text text-muted flex-grow-1" data-i18n="project1Description">
-                                Aplicação web para a extração de dados de arquivos XML de Nota Fiscal Eletrônica (NF-e),
-                                por meio de uma tabela interativa, permitindo a geração de relatórios consolidados e
-                                exportação em CSV.
-                            </p>
-                            <div class="mt-auto">
-                                <span class="badge bg-accent me-2">JavaScript</span>
-                                <span class="badge bg-accent me-2">DOM</span>
-                                <span class="badge bg-accent me-2">XML Parser</span>
-                                <div class="mt-3">
-                                    <a href="https://cassioaug.github.io/web-app-relatorio-icms/" target="_blank"
-                                        class="btn btn-outline-primary btn-sm w-100" data-i18n="viewProject">
-                                        Ver Projeto
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 2: Debian Bundle Manager -->
-                <div class="col-md-4 mb-4">
-                    <div class="card h-100 border-0 shadow-sm portfolio-card">
-                        <div class="card-body p-4 d-flex flex-column">
-                            <div class="d-flex align-items-center mb-3">
-                                <div class="icon-container rounded-circle me-3">
-                                    <i class="fas fa-terminal fa-lg"></i>
-                                </div>
-                                <h5 class="card-title mb-0" data-i18n="project2Title">Debian Bundle Manager</h5>
-                            </div>
-                            <p class="card-text text-muted flex-grow-1" data-i18n="project2Description">
-                                Um poderoso script Bash para automatizar a instalação de software em sistemas baseados
-                                em Debian usando APT e Flatpak a partir de um arquivo de texto.
-                            </p>
-                            <div class="mt-auto">
-                                <span class="badge bg-accent me-2">Bash</span>
-                                <span class="badge bg-accent me-2">Linux</span>
-                                <span class="badge bg-accent me-2">Script</span>
-                                <div class="mt-3">
-                                    <a href="https://github.com/CassioAug/debian-bundle-manager" target="_blank"
-                                        class="btn btn-outline-primary btn-sm w-100" data-i18n="viewProject">
-                                        Ver Projeto
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 3: JudInfo -->
-                <div class="col-md-4 mb-4">
-                    <div class="card h-100 border-0 shadow-sm portfolio-card">
-                        <div class="card-body p-4 d-flex flex-column">
-                            <div class="d-flex align-items-center mb-3">
-                                <div class="icon-container rounded-circle me-3">
-                                    <i class="fab fa-python fa-lg"></i>
-                                </div>
-                                <h5 class="card-title mb-0" data-i18n="project3Title">JudInfo - CNJ DataJud CLI</h5>
-                            </div>
-                            <p class="card-text text-muted flex-grow-1" data-i18n="project3Description">
-                                Uma ferramenta de linha de comando intuitiva, desenvolvida em Python para interagir com
-                                a API DataJud do Conselho Nacional de Justiça (CNJ). Projetada para advogados,
-                                desenvolvedores e analistas, com o objetivo de automatizar e simplificar o acesso a
-                                dados judiciais públicos.
-                            </p>
-                            <div class="mt-auto">
-                                <span class="badge bg-accent me-2">Python</span>
-                                <span class="badge bg-accent me-2">Automation</span>
-                                <span class="badge bg-accent me-2">API</span>
-                                <div class="mt-3">
-                                    <a href="https://github.com/CassioAug/judinfo" target="_blank"
-                                        class="btn btn-outline-primary btn-sm w-100" data-i18n="viewProject">
-                                        Ver Projeto
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="py-5 bg-light">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-8 mx-auto text-center mb-5">
-                    <h2 class="section-title mb-4" data-i18n="contactTitle">Entre em Contato</h2>
-                    <p class="text-muted" data-i18n="contactDescription">Estou disponível para novos projetos e
-                        oportunidades. Entre em contato para conversarmos!</p>
-                </div>
-            </div>
-            <div class="row justify-content-center">
-                <div class="col-lg-8">
-                    <div class="card border-0 shadow-sm">
-                        <div class="card-body p-4 p-md-5">
-                            <form id="contactForm">
-                                <div class="row">
-                                    <div class="col-md-6 mb-3">
-                                        <label for="name" class="form-label" data-i18n="formName">Nome</label>
-                                        <input type="text" class="form-control" id="name" name="entry.765598628"
-                                            required>
-                                    </div>
-                                    <div class="col-md-6 mb-3">
-                                        <label for="email" class="form-label" data-i18n="formEmail">E-mail</label>
-                                        <input type="email" class="form-control" id="email" name="entry.647321037"
-                                            required>
-                                    </div>
-                                </div>
-                                <div class="mb-3">
-                                    <label for="subject" class="form-label" data-i18n="formSubject">Assunto</label>
-                                    <input type="text" class="form-control" id="subject" name="entry.16358610" required>
-                                </div>
-                                <div class="mb-4">
-                                    <label for="message" class="form-label" data-i18n="formMessage">Mensagem</label>
-                                    <textarea class="form-control" id="message" name="entry.2022728961" rows="5"
-                                        required></textarea>
-                                </div>
-                                <div id="form-status" style="display: none;"></div>
-                                <div class="text-center">
-                                    <button type="submit" class="btn btn-primary btn-lg px-5"
-                                        data-i18n="formSubmit">Enviar Mensagem</button>
-                                </div>
-                            </form>
+                            <p class="mb-0" data-i18n="integrationDescription">A combinação entre a prática jurídica e o
+                                desenvolvimento de sistemas me permite atuar com maior precisão, organização e
+                                eficiência. Seja na condução técnica de processos e contratos, seja na estruturação de
+                                dados e automação de rotinas administrativas e jurídicas, o foco está sempre em
+                                soluções claras, confiáveis e adaptadas à necessidade real de cada demanda.</p>
                         </div>
                     </div>
                 </div>
@@ -399,18 +266,19 @@
     <footer class="py-4">
         <div class="container">
             <div class="row align-items-center">
-                <div class="col-md-6 text-center text-md-start">
-                    <p class="mb-0" data-i18n="footerText">&copy; 2025 Cássio Augusto Couto Soares. Todos os direitos
-                        reservados.</p>
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    <p class="mb-0" data-i18n="footerText">&copy; 2026 Cássio Augusto Couto Soares · OAB/MG nº 167.341.
+                        Todos os direitos reservados.</p>
                 </div>
                 <div class="col-md-6 text-center text-md-end">
                     <div class="social-links">
-                        <a href="https://www.linkedin.com/in/cassio-soares-096237244" class="text-white me-3"><i
+                        <a href="https://www.linkedin.com/in/cassio-soares-096237244" target="_blank"
+                            rel="noopener noreferrer" class="text-white me-3" aria-label="LinkedIn"><i
                                 class="fab fa-linkedin fa-lg"></i></a>
-                        <a href="https://github.com/CassioAug" class="text-white me-3"><i
-                                class="fab fa-github fa-lg"></i></a>
-                        <a href="https://www.instagram.com/cassio.soares.adv/" class="text-white"><i
-                                class="fab fa-instagram fa-lg"></i></a>
+                        <a href="https://github.com/CassioAug" target="_blank" rel="noopener noreferrer"
+                            class="text-white me-3" aria-label="GitHub"><i class="fab fa-github fa-lg"></i></a>
+                        <a href="https://www.instagram.com/cassio.soares.adv/" target="_blank" rel="noopener noreferrer"
+                            class="text-white" aria-label="Instagram"><i class="fab fa-instagram fa-lg"></i></a>
                     </div>
                 </div>
             </div>
